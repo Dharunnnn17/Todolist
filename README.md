@@ -250,7 +250,7 @@ li {
 
 ```
 ## OUTPUT
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a0334b73-63fb-407a-a728-ec94ffe3b28d" />
+<img width="870" height="500" alt="image" src="https://github.com/user-attachments/assets/08e99add-5a64-47d4-885a-f06e7bf7f790" />
 
 
 ## RESULT
